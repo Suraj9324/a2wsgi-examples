@@ -1,0 +1,13 @@
+---
+coverage:
+  status:
+    project:
+      default:
+        target: auto
+        threshold: 1%
+        paths:
+          - src
+        if_ci_failed: error
+        informational: false
+    patch: off
+comment: true
